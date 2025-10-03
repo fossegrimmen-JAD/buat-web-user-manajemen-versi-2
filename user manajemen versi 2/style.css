@@ -1,0 +1,77 @@
+/* Reset dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #4e54c8, #8f94fb); /* gradasi ungu-biru */
+}
+
+/* Kotak login */
+.kotak-login {
+     background: #0098B0;
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0px 8px 30px rgba(0, 0, 0, 0.25);
+  width: 360px;
+  text-align: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Judul */
+.kotak-login h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #000;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Label */
+.kotak-login label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #333;
+    text-align: left; /* label ke kiri */
+}
+
+/* Input */
+.kotak-login input {
+    width: 90%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+}
+
+.kotak-login input::placeholder {
+    color: #888;
+}
+
+/* Tombol */
+.kotak-login button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #6a11cb, #2575fc); /* gradasi tombol */
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.kotak-login button:hover {
+    opacity: 0.9;
+}
